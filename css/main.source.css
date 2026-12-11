@@ -11263,3 +11263,20 @@ h2 {
 .worksheet-card .primary-button {
   margin-block-start: auto;
 }
+
+.contact-topic-list li:not(:has(span)) {
+  grid-template-columns: minmax(0, 1fr);
+  padding: 12px 16px;
+}
+
+.faq-panel {
+  align-content: start;
+}
+
+.contact-hero {
+  max-width: none;
+}
+
+.contact-shell {
+  padding-bottom: clamp(40px, 6vw, 72px);
+}
