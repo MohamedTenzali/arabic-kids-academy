@@ -11280,3 +11280,33 @@ h2 {
 .contact-shell {
   padding-bottom: clamp(40px, 6vw, 72px);
 }
+
+.site-nav .nav-support {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #ffd54a, #ffb020);
+  color: #3a2400;
+  font-weight: 900;
+  padding: 8px 16px;
+  box-shadow: 0 4px 0 #e0961a, 0 8px 18px rgba(255, 176, 32, 0.35);
+  white-space: nowrap;
+  animation: nav-support-hop 3s ease-in-out infinite;
+}
+.site-nav .nav-support:hover,
+.site-nav .nav-support:focus-visible {
+  animation: none;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 0 #e0961a, 0 12px 22px rgba(255, 176, 32, 0.45);
+  color: #3a2400;
+}
+@keyframes nav-support-hop {
+  0%, 80%, 100% { transform: translateY(0); }
+  85% { transform: translateY(-6px); }
+  90% { transform: translateY(0); }
+  94% { transform: translateY(-3px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .site-nav .nav-support { animation: none; }
+}

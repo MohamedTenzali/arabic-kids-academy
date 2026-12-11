@@ -1745,3 +1745,16 @@ document.addEventListener("click", (event) => {
     downloadButton.removeAttribute("aria-busy");
   }, 3500);
 });
+
+document.querySelectorAll(".site-nav").forEach((nav) => {
+  if (nav.querySelector(".nav-support")) return;
+  const support = document.createElement("a");
+  support.className = "nav-support";
+  support.href = "https://ko-fi.com/arabicokids";
+  support.target = "_blank";
+  support.rel = "noopener noreferrer";
+  support.setAttribute("aria-label", "Steun ArabicOKids via Ko-fi (opent in nieuw tabblad)");
+  support.innerHTML = '<span aria-hidden="true">☕</span> Steun ArabicOKids';
+  const home = nav.querySelector('a[href="/"]');
+  if (home) home.after(support); else nav.prepend(support);
+});
