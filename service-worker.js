@@ -1,4 +1,4 @@
-const CACHE_NAME = "arabicokids-v2026-77";
+const CACHE_NAME = "arabicokids-v2026-78";
 const APP_ROOT = self.registration.scope;
 const INDEX_URL = new URL("index.html", APP_ROOT).href;
 const CORE_CACHE = [

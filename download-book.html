@@ -244,6 +244,18 @@
         transform: translateY(2px);
         box-shadow: none;
       }
+      .book-form-body .book-form-note {
+        margin: 18px 0 0;
+        color: var(--color-text);
+        font-family: 'Nunito', sans-serif;
+        font-size: 1rem;
+        font-weight: 700;
+        line-height: 1.5;
+        text-align: center;
+      }
+      /* Ook verborgen als de stijl van Brevo niet laadt */
+      .book-form-body .sib-hide-loader-icon,
+      .book-form-body .input--hidden { display: none !important; }
       .book-form-body .entry_errored .input { border-color: #ef4444; }
       .book-form-body .sib-form-message-panel { border-radius: 12px; margin: 8px 0 0; }
 
@@ -328,12 +340,12 @@
               <div id="sib-container-1" class="sib-container--large sib-container--vertical">
                 <form id="sib-form-1" method="POST"
                   action="https://8561d9ee.sibforms.com/serve/MUIFAMlDlkBfzNRsTYDcP20WLYckBUNE0DV8iru0VS04Njp005t7EQAsXYZ-6Qi7C0tTMJrPayL1q3xXXb5b0quN6eQGCKI6rwIBYnZTJApfYcMPLQEYTdlV-094UBLoU-181Ufv5HtIgN2_3eGz5r1KrajG75TmJryndyNcU5F8qdRBV_PRXC4ZFGvV4VO_BkfUlP040VYusazOEw=="
-                  data-type="subscription" novalidate>
+                  data-type="subscription">
                   <div class="form__entry entry_block">
                     <div class="form__label-row">
-                      <label class="entry__label" for="FIRSTNAME-1">Voornaam</label>
+                      <label class="entry__label" for="FIRSTNAME-1">Voornaam <span style="color:#ef4444">*</span></label>
                       <div class="entry__field">
-                        <input class="input" type="text" id="FIRSTNAME-1" name="FIRSTNAME" placeholder="Voornaam" autocomplete="given-name">
+                        <input class="input" type="text" id="FIRSTNAME-1" name="FIRSTNAME" placeholder="Voornaam" autocomplete="given-name" pattern=".*\S.*" title="Vul je voornaam in" required>
                       </div>
                     </div>
                   </div>
@@ -368,7 +380,8 @@
                       </button>
                     </div>
                   </div>
-                  <input type="text" name="email_address_check" value="" class="input--hidden">
+                  <p class="book-form-note">Bevestig je e-mail via de mail die je krijgt. Kijk ook in je spam.</p>
+                  <input type="text" name="email_address_check" value="" class="input--hidden" tabindex="-1" autocomplete="off" aria-hidden="true">
                   <input type="hidden" name="locale" value="nl">
                   <input type="hidden" name="html_type" value="simple">
                   <input type="hidden" name="sib_simple_form" value="1">
@@ -391,12 +404,12 @@
               <div id="sib-container-2" class="sib-container--large sib-container--vertical">
                 <form id="sib-form-2" method="POST"
                   action="https://8561d9ee.sibforms.com/serve/MUIFAJQZHbM05AAEv5C3iSij-3rbvLftWYFowy7C2wZ4mlo6tPAJLIk2sJITOMqTA1a0r_-C3j5jW_UnkY4EtkL2CgRtSqPL5c5f3asXolU_YQfihhk8tTAKQdm81dnCce0699ula6rUK2iqzMD1ll1ywwjG0Eb5DMnPcmWHBMzlBid0p8VTfnUp4ixtrQqH1pCrNe6eKKvx_9XIig=="
-                  data-type="subscription" novalidate>
+                  data-type="subscription">
                   <div class="form__entry entry_block">
                     <div class="form__label-row">
-                      <label class="entry__label" for="FIRSTNAME-2">Voornaam</label>
+                      <label class="entry__label" for="FIRSTNAME-2">Voornaam <span style="color:#ef4444">*</span></label>
                       <div class="entry__field">
-                        <input class="input" type="text" id="FIRSTNAME-2" name="FIRSTNAME" placeholder="Voornaam" autocomplete="given-name">
+                        <input class="input" type="text" id="FIRSTNAME-2" name="FIRSTNAME" placeholder="Voornaam" autocomplete="given-name" pattern=".*\S.*" title="Vul je voornaam in" required>
                       </div>
                     </div>
                   </div>
@@ -431,7 +444,8 @@
                       </button>
                     </div>
                   </div>
-                  <input type="text" name="email_address_check" value="" class="input--hidden">
+                  <p class="book-form-note">Bevestig je e-mail via de mail die je krijgt. Kijk ook in je spam.</p>
+                  <input type="text" name="email_address_check" value="" class="input--hidden" tabindex="-1" autocomplete="off" aria-hidden="true">
                   <input type="hidden" name="locale" value="nl">
                   <input type="hidden" name="html_type" value="simple">
                   <input type="hidden" name="sib_simple_form" value="1">
@@ -474,6 +488,5 @@
       </div>
     </footer>
     <a class="back-to-top" href="#main-content" aria-label="Terug naar boven"><span>Terug naar boven</span></a>
-    <script defer src="https://sibforms.com/forms/end-form/build/main.js"></script>
   </body>
 </html>
